@@ -1,0 +1,25 @@
+@url = http://localhost:5000/api/People
+
+GET {{url}}
+
+###
+
+POST {{url}}
+Content-Type: application/json
+
+{ "firstName": "Ali", "secondName": "Hassan", "thirdName": null, "age": 25 }
+
+###
+
+GET {{url}}/1
+
+###
+
+PUT {{url}}/1
+Content-Type: application/json
+
+{ "firstName": "Ali", "secondName": "Hassan", "thirdName": "Kareem", "age": 26 }
+
+###
+
+DELETE {{url}}/1
